@@ -1,0 +1,52 @@
+[
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Returns.csv",
+    "p_sink_folder": "Returns",
+    "p_sink_file": "returns.csv"
+  },
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Calendar.csv",
+    "p_sink_folder": "Calendar",
+    "p_sink_file": "calendar.csv"
+  },
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Customers.csv",
+    "p_sink_folder": "Customers",
+    "p_sink_file": "customer.csv"
+  },
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Product_Categories.csv",
+    "p_sink_folder": "Product_Categories",
+    "p_sink_file": "products_categories.csv"
+  },
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Product_Subcategories.csv",
+    "p_sink_folder": "Sub_Categories",
+    "p_sink_file": "sub_categories.csv"
+  },
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Products.csv",
+    "p_sink_folder": "Products",
+    "p_sink_file": "products.csv"
+  },
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Sales_2015.csv",
+    "p_sink_folder": "Sales_2015",
+    "p_sink_file": "sales_2015.csv"
+  },
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Sales_2016.csv",
+    "p_sink_folder": "Sales_2016",
+    "p_sink_file": "sales_2016.csv"
+  },
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Sales_2017.csv",
+    "p_sink_folder": "Sales_2017",
+    "p_sink_file": "sales_2017.csv"
+  },
+  {
+    "p_rel_url": "anshlambaoldgit/Adventure-Works-Data-Engineering-Project/refs/heads/main/Data/AdventureWorks_Territories.csv",
+    "p_sink_folder": "Territories",
+    "p_sink_file": "territories.csv"
+  }
+]
