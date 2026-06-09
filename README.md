@@ -6,7 +6,7 @@ An end-to-end data engineering project built on Microsoft Azure, transforming ra
 
 ## Architecture
 
-![Pipeline Architecture](screenshots/overview.png)
+![Pipeline Architecture](screenshots/architecture.png)
 
 | Layer | Tool | Description |
 |---|---|---|
