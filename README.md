@@ -98,4 +98,4 @@ azure-adventure-works-pipeline/
 
 ---
 
-*Built as a portfolio project following the Azure Data Engineering pipeline tutorial by Ansh Lamba.*
+*Built as a portfolio project to demonstrate end-to-end data engineering on Microsoft Azure.*
